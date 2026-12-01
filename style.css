@@ -173,6 +173,7 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
     display: grid;
     grid-template-columns: 1fr auto 1fr;
     align-items: center;
+    padding: 1rem 2rem;
 }
 
 .left {
@@ -185,4 +186,11 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
 
 .right {
     justify-self: end;
+}
+
+.header-menu {
+    display: flex;
+    gap: 1.5rem;
+    font-weight: 500;
+    color: var(--gray-600);
 }
