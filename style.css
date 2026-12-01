@@ -284,3 +284,19 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
     grid-template-rows: 1fr 1fr;
     gap: 1rem;
 }
+
+/* 
+=====================
+        Form
+=====================
+*/
+
+form {
+    background-color: var(--gray-100);
+}
+
+fieldset {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    border: none;
+}
