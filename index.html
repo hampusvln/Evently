@@ -17,24 +17,44 @@
 <body>
 
     <!-- Header -->
-    <header class="">
+    <header class="content-grid">
 
-        <span>Evently</span>
+        <div class="header-inner">
 
-        <ul>
-            <li><a>Hem</a></li>
-            <li><a>Evenemang</a></li>
-            <li><a>kategorier</a></li>
-            <li><a>Om oss</a></li>
-            <li><a>Kontakt</a></li>
-        </ul>
+            <div class="logo left">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true">
+                    <path
+                        d="M12 2c-.4 2.3-1.8 3.7-4.1 4.1C10.2 6.5 11.6 7.9 12 10.2c.4-2.3 1.8-3.7 4.1-4.1-2.3-.4-3.7-1.8-4.1-4.1zM6 10c-.3 1.7-1.3 2.7-3 3 1.7.3 2.7 1.3 3 3 .3-1.7 1.3-2.7 3-3-1.7-.3-2.7-1.3-3-3zm12 2c-.3 1.7-1.3 2.7-3 3 1.7.3 2.7 1.3 3 3 .3-1.7 1.3-2.7 3-3-1.7-.3-2.7-1.3-3-3z" />
+                </svg>
+                <span>Evently</span>
+            </div>
 
-        <a>Skapa konto</a>
+            <nav class="center">
+                <ul>
+                    <li><a>Hem</a></li>
+                    <li><a>Evenemang</a></li>
+                    <li><a>kategorier</a></li>
+                    <li><a>Om oss</a></li>
+                    <li><a>Kontakt</a></li>
+                </ul>
+            </nav>
+
+            <div class="right">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+                <a>Skapa konto</a>
+            </div>
+
+        </div>
     </header>
 
 
     <!-- Main content -->
-    <main>
+    <main class="content-grid">
 
         <section class="hero">
 
@@ -114,33 +134,42 @@
             Nära dig
             Upptäck evenemang i ditt område och stöd lokala arrangörer.
         </section>
-        
+
     </main>
 
     <!-- Footer -->
-    <footer>
-        Evently
-        Evently samlar lokala evenemang så att du enkelt kan upptäcka, planera och dela upplevelser som berikar din
-        vardag.
+    <footer class="content-grid full-width">
+        <span>Evently</span>
+       <p>Evently samlar lokala evenemang så att du enkelt kan upptäcka, planera och dela upplevelser som berikar din
+        vardag.</p> 
 
 
-        Utforska
-        Alla evenemang
-        Kategorier
-        Helgens tips
-        Populära
+        <h3>Utforska</h3>
+        <nav>
+            <ul>
+                <li><a></a>Alla evenemang</a></li>
+               <li><a>Kategorier</a></li>
+                <li><a></a>Helgens tips</a></li>
+                <li><a>Populära</a></li>
+            </ul>
+        </nav>
 
-        Om Evently
-        Om oss
-        För arrangörer
-        Vanliga frågor
-        Nyheter
-
-        Kontakt
-        info@evently.se
-        031-123 45 67
-        Stora Badhusgatan 18
-        411 21 Göteborg
+        <h3>Om Evently</h3>
+        <nav>
+            <ul>
+                <li><a></a>Om oss</a></li>
+               <li><a>För arrangörer</a></li>
+                <li><a></a>Vanliga frågor</a></li>
+                <li><a>Nyheter</a></li>
+            </ul>
+        </nav>
+        <address>
+            <h3>Kontakt</h3>
+            info@evently.se<br>
+            031-123 45 67<br>
+            Stora Badhusgatan 18<br>
+            411 21 Göteborg
+        </address>
     </footer>
 
 </body>
