@@ -206,3 +206,17 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
     font-weight: 500;
     color: var(--gray-600);
 }
+
+/* Header search & create account */
+.header-actions {
+    display:flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.create-account {
+    background-color: var(--purple-600);
+    color: var(--white);
+    padding: 0.5rem 1.5rem;
+    border-radius: 4px;
+}
