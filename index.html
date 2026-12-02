@@ -56,53 +56,73 @@
     <!-- Main content -->
     <main class="content-grid">
 
-        <section class="hero content-grid">
+        <section class="hero">
 
-        <div class="hero-inner">
+            <div class="hero-inner">
 
-            <div class="hero-text">
-                
-                <p class="hero-tag">Upptäck. Upplev. Minns.</p>
+                <div class="hero-text">
+                    
+                    <p class="hero-tag">Upptäck. Upplev. Minns.</p>
 
-                <h1 class="hero-headline">Hitta lokala evenemang du kommer älska</h1>
+                    <h1 class="hero-headline">Hitta lokala evenemang du kommer älska</h1>
 
-                <p class="hero-description">Från konserter och marknader till workshops och familjeaktiviteter. Upptäck vad som händer nära dig.</p>
+                    <p class="hero-description">Från konserter och marknader till workshops och familjeaktiviteter. Upptäck vad som händer nära dig.</p>
 
-                <div class="hero-actions">
+                    <div class="hero-actions">
 
-                    <a class="hero-button fill" href="#">Utforska evenemang</a> 
-                    <a class="hero-button border" href="#">Se helgens tips</a>
+                        <a class="hero-button fill" href="#">Utforska evenemang</a> 
+                        <a class="hero-button border" href="#">Se helgens tips</a>
 
-                </div>
-            </div>
-
-            <div class="hero-images">
-
-                <img class="image-full" src="/assets/images/dancefloor.jpg">
-
-                <div class="image-stacked">
-                    <img src="/assets/images/townsquare.jpg">
-                    <img src="/assets/images/camera.jpg">
+                    </div>
                 </div>
 
-            </div>
+                <div class="hero-images">
 
-        </div>
+                    <img class="image-full" src="/assets/images/dancefloor.jpg">
+
+                    <div class="image-stacked">
+                        <img src="/assets/images/townsquare.jpg">
+                        <img src="/assets/images/camera.jpg">
+                    </div>
+
+                </div>
+
+            </div>
 
         </section>
         
-        <form>
-            <h2>Hitta rätt evenemang</h2>
-            Sökord
-            Kategori
-            Alla kategorier
-            Konsert
-            Marknad
-            Workshop
-            Familj
-            Sport / Hälsa
-            Datum
-            Sök evenemang
+        <form class="content-grid full-width">
+
+            <fieldset>
+                <legend>Hitta Rätt evenemang</legend>
+                
+                <div class="form-field">
+                    <label for="search-word">Sökord</label>
+                    <input type="text" id="search-word" name="search-word">
+                </div>
+
+                <div class="form-field">
+                    <label for="category">Kategori</label>
+                    <select id="category" name="category">
+                        <option value="" selected>kategorier</option> 
+                        <option value="concert">Konsert</option>
+                        <option value="market">Marknad</option> 
+                        <option value="workshop">Workshop</option> 
+                        <option value="family">Familj</option>
+                        <option value="sport-health">Sport / Hälsa</option>
+                    </select>
+                </div>
+
+                <div class="form-field">
+                    <label for="date">Datum</label>
+                    <input type="date">
+                </div>
+
+                <button class="submit-button" type="submit">Sök evenemang</button>
+                
+            </fieldset>
+
+
         </form>
 
         <section class="popular-events">
