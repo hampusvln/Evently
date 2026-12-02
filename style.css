@@ -199,6 +199,7 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
 /* Header logo */
 .logo {
     display: flex;
+    gap: var(--spacing-xs);
 }
 
 .logo-text {
@@ -472,6 +473,7 @@ legend {
        Banner
 =====================
 */
+
 .banner {
     background-color: var(--mint-50);
     padding: 4rem;
@@ -505,4 +507,58 @@ legend {
     aspect-ratio: 1;
     background-color: var(--mint-200);
     border-radius: 50%;
+}
+
+/* 
+=====================
+       Footer
+=====================
+*/
+
+footer {
+    background-color: var(--gray-950);
+    color: var(--white);
+
+    h3 {
+        font-size: 16px;
+        text-transform: uppercase;
+    }
+
+    li,
+    p,
+    a {
+        font-size: 14px;
+        color: var(--gray-400);
+    }
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    padding: 4rem 0;
+}
+
+.footer-brand {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+}
+
+.some-icons {
+    display: flex;
+    gap: 2rem;
+}
+
+.explore-wrapper,
+.about-wrapper,
+.address-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-2xs);
+
+    li,
+    p,
+    a {
+        line-height: 2;
+    }
 }
