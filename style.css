@@ -315,12 +315,50 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
 
 form {
     background-color: var(--gray-100);
+    padding: 2rem 0;
     
 }
 
 fieldset {
-    grid-column: content;
+    grid-column: content; /* Place elements between content-start and content-end */
     display: grid;
     grid-template-columns: 1fr 1fr 1fr 1fr;
+    padding: 1rem 0;
     border: none;
+}
+
+label {
+    display: block; /* Puts the label on top of the container */
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: var(--spacing-xs);
+}
+
+legend {
+    font-size: x-large;
+    font-weight: 700;
+}
+
+.form-field {
+    margin-right: var(--spacing-sm);
+}
+
+/* Input fields */
+.form-field input,
+.form-field select {
+    width: 100%;
+    padding: var(--spacing-xs);
+    border: 1px solid var(--gray-400);
+    border-radius: 4px;
+}
+
+.submit{
+    align-self: end;
+    padding: var(--spacing-xs);
+    height: 39px;
+    background-color: var(--purple-600);
+    color: var(--white);
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
 }
