@@ -362,3 +362,107 @@ legend {
     border-radius: 4px;
     cursor: pointer;
 }
+
+/* 
+=====================
+    Popular Events
+=====================
+*/
+.popular-events {
+    display: grid;
+    gap: var(--spacing-md);
+    margin-block: var(--spacing-2xl);
+}
+
+.popular-events-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.popular-events-header h2 {
+    font-size: xx-large;
+    font-weight: 700;
+}
+
+.popular-events-header a {
+    font-weight: 600;
+    color: var(--purple-600);
+}
+
+.event-wrapper {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--spacing-sm);
+}
+
+.event-card {
+    display: grid;
+    grid-template-rows: 1fr auto;
+    border-radius: 6px;
+
+    /*  W3schools Shadow cards  */
+    /* https://www.w3schools.com/css/css3_shadows_box.asp */
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    
+    overflow: hidden;
+}
+
+.event-card-content {
+    display: grid;
+    gap: var(--spacing-sm);
+    padding: var(--spacing-sm);
+}
+
+.event-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Card header (Tag & Date) styleing */
+.card-header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.gray-text {
+    color: var(--gray-600);
+}
+
+.tag {
+    font-weight: 500;
+    padding: 3px 10px;
+    text-transform: uppercase;
+}
+
+.purple {
+    background-color: var(--purple-200);
+    color: var(--purple-800);
+}
+
+.emerald {
+    background-color: var(--emerald-100);
+    color: var(--emerald-800);
+}
+
+.orange {
+    background-color: var(--orange-100);
+    color: var(--orange-800);
+}
+
+.pink {
+    background-color: var(--pink-100);
+    color: var(--pink-800);
+}
+
+.blue {
+    background-color: var(--blue-100);
+    color: var(--blue-800);
+}
+
+.event-card h3 {
+    font-size: large;
+    font-weight: 600;
+}
