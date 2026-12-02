@@ -362,3 +362,59 @@ legend {
     border-radius: 4px;
     cursor: pointer;
 }
+
+/* 
+=====================
+    Popular Events
+=====================
+*/
+
+.event-wrapper {
+    display: grid;
+    grid-template-columns:auto auto auto;
+    gap: var(--spacing-sm);
+
+}
+
+.event-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    border: 1px solid var(--gray-100);
+    border-radius: 6px;
+}
+
+.event-card img {
+    object-fit: cover;
+}
+
+/* Event catagory tag styleing */
+.tag {
+    font-weight: 500;
+    padding: 3px 10px;
+}
+
+.purple {
+    background-color: var(--purple-200);
+    color: var(--purple-800);
+}
+
+.emerald {
+    background-color: var(--emerald-100);
+    color: var(--emerald-800);
+}
+
+.orange {
+    background-color: var(--orange-100);
+    color: var(--orange-800);
+}
+
+.pink {
+    background-color: var(--pink-100);
+    color: var(--pink-800);
+}
+
+.blue {
+    background-color: var(--blue-100);
+    color: var(--blue-800);
+}
